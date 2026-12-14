@@ -1,16 +1,16 @@
-<h1 align="center">Hey, I'm Yusra 👋</h1>
+# Hey, I'm Yusra 👋
 
 <p align="center">
-  <b>CS Student @ AKTU · GSSoC 2026 Contributor & Ambassador · Exploring AI, Open Source & Cloud</b>
+  <b>B.Tech CSE @ AKTU · Google Student Ambassador '26 · Aspiring Software Engineer</b>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HERE" target="_blank">
+  <a href="YOUR-LINKEDIN-URL" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;
-  <a href="https://gssoc.girlscript.org/profile/0062ba58-73ce-4d15-a00b-ff041adbc7ac" target="_blank">
-    <img src="https://img.shields.io/badge/GSSoC%202026-Contributor%20%26%20Ambassador-teal?style=for-the-badge" />
+  <a href="https://github.com/yusrafiroz611-lang" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
@@ -18,30 +18,31 @@
 
 ### 👩‍💻 About Me
 
-- 🎓 B.Tech CSE student at **Dr. A.P.J. Abdul Kalam Technical University (AKTU)**, entering 3rd year
-- 🌱 Currently learning **Java**, exploring **AI/ML** and **Open Source**
-- 🚀 Selected for **GSSoC 2026** — contributing to real projects this summer (May → August 2026)
-- 🤝 Open to collaborations, learning together, and building cool things
-- 📍 Based in Moradabad, India
+- 🎓 Third-year B.Tech Computer Science student at **Dr. A.P.J. Abdul Kalam Technical University (AKTU)**
+- 🌐 Selected for the **Google Student Ambassador Programme 2026**
+- 💻 Learning and building with **Python and Java**
+- 🤖 Exploring AI, cloud technologies, backend development and emerging tools
+- 🚀 Interested in hackathons, open-source collaboration and building practical projects
+- 🎤 Actively involved in college events, hosting, student initiatives and tech communities
+- 📍 India
 
 ---
 
-### 🔥 What I'm Working On This Summer
+### 🚀 Projects & What I'm Building
 
-```
-GSSoC 2026  →  Open Source contributions + AI/Agents for India track
-Java Basics  →  Building a strong foundation
-GitHub       →  Making this profile something I'm actually proud of
-```
+- **Terminal Application Framework** — A modular Python-based terminal framework featuring a Pong game and system monitoring application.
+- **Privacy-Aware AI Security Copilot** — Exploring AI-powered security and developer tools.
+- **Basic Calculator** — A Python command-line project built to strengthen programming fundamentals.
 
 ---
 
 ### 🛠️ Languages & Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-121011?style=flat-square&logo=gnu-bash&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-121011?style=flat-square&logo=gnu-bash&logoColor=white)
 
 ---
 
@@ -55,18 +56,26 @@ GitHub       →  Making this profile something I'm actually proud of
 
 ---
 
-### 🌱 Currently Learning
+### 🌱 Currently Exploring
 
-- ☕ Java — OOP, data structures, problem solving
-- 🤖 Basics of AI and how to build simple agents
-- 🔧 How open source collaboration actually works (PRs, issues, code reviews)
+- ☕ Java — OOP, data structures and problem solving
+- 🐍 Python — project development and practical applications
+- 🤖 AI/ML — understanding AI tools and building useful applications
+- ☁️ Cloud technologies and backend development
+- 🔧 Git, GitHub and collaborative development workflows
+
+---
+
+### Beyond the Code
+
+Hackathons, college initiatives, event hosting, technology communities and constant learning. I enjoy exploring opportunities that let me build, collaborate and grow beyond the classroom.
 
 ---
 
 <p align="center">
-  <i>"I don't have it all figured out — but I'm showing up every day."</i>
+  <i>"Learning by building, growing by doing."</i>
 </p>
 
 <p align="center">
-  <b>Let's connect → <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HERE">LinkedIn</a></b>
+  <b>Let's connect → <a href="YOUR-LINKEDIN-URL">LinkedIn</a></b>
 </p>
